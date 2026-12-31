@@ -1,5 +1,8 @@
 <?php
 
+use App\Http\Middleware\EnsureActiveUser;
+use App\Http\Middleware\EnsureAdminRole;
+use App\Http\Middleware\SyncGroupBuyState;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -11,15 +14,14 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware) {
-        // Diaktifkan nanti oleh Yusuf di Tahap 2E & 3E:
-        // $middleware->web(append: [
-        //     \App\Http\Middleware\SyncGroupBuyState::class,
-        // ]);
-        //
-        // $middleware->alias([
-        //     'active' => \App\Http\Middleware\EnsureActiveUser::class,
-        //     'admin' => \App\Http\Middleware\EnsureAdminRole::class,
-        // ]);
+        $middleware->web(append: [
+            SyncGroupBuyState::class,
+        ]);
+
+        $middleware->alias([
+            'active' => EnsureActiveUser::class,
+            'admin' => EnsureAdminRole::class,
+        ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {
         //
