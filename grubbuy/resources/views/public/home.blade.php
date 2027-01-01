@@ -22,7 +22,7 @@
             </div>
         </div>
         <div class="gb-hero-illust">
-            <img src="{{ asset('images/illustrations/hero-cart.svg') }}" alt="Ilustrasi keranjang belanja bersama berisi paket dan label diskon persen">
+            <img src="{{ asset('images/illustrations/hero-cart.png') }}" alt="Ilustrasi keranjang belanja bersama berisi paket dan label diskon persen">
         </div>
     </section>
 

@@ -8,7 +8,6 @@ use App\Models\Order;
 use App\Models\Payment;
 use App\Models\Product;
 use App\Models\User;
-use App\Services\GroupTransactionService;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\View\View;
 
@@ -64,9 +63,14 @@ class DashboardController extends Controller
         ));
     }
 
-    public function syncGroups(GroupTransactionService $txService): RedirectResponse
+    public function syncGroups(): RedirectResponse
     {
-        $res = $txService->syncDueState();
+        $serviceClass = 'App\\Services\\GroupTransactionService';
+        if (! class_exists($serviceClass)) {
+            return back()->with('info', 'Fitur sinkronisasi grup otomatis belum tersedia pada tahap ini.');
+        }
+
+        $res = app($serviceClass)->syncDueState();
 
         return back()->with(
             'success',

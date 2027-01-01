@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'Panel Admin — GroupBuy')</title>
+    <link rel="icon" type="image/png" href="{{ asset('images/brand/favicon.png') }}">
     <link rel="stylesheet" href="{{ asset('css/groupbuy.css') }}">
     @stack('styles')
 </head>
@@ -23,7 +24,7 @@
         <aside id="panelSidebar" class="gb-sidebar" aria-label="Navigasi Panel Admin">
             <div class="gb-sidebar-head">
                 <a href="{{ route('admin.dashboard') }}" class="gb-brand">
-                    <span class="gb-brand-logo"><x-icon name="cart" :size="20" /></span>
+                    <img src="{{ asset('images/brand/groupbuy-logo.png') }}" alt="Logo GroupBuy" class="gb-brand-logo-img">
                     <span>
                         <span class="gb-brand-title">GroupBuy</span>
                         <span class="gb-brand-sub">Panel Admin</span>

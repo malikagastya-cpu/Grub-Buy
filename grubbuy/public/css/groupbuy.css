@@ -379,6 +379,26 @@ h1, h2, h3, h4 {
     justify-content: center;
 }
 
+.gb-brand-logo-img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    flex-shrink: 0;
+    display: block;
+    filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.22));
+}
+
+.gb-brand-logo-sm {
+    width: 34px;
+    height: 34px;
+}
+
+.gb-brand-logo-lg {
+    width: 54px;
+    height: 54px;
+    margin: 0 auto 10px;
+}
+
 .gb-brand-title {
     font-size: 1.25rem;
     font-weight: 800;
@@ -674,8 +694,11 @@ h1, h2, h3, h4 {
 }
 
 .gb-hero-illust img {
-    max-height: 172px;
+    max-height: 192px;
     width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 22px rgba(5, 15, 38, 0.28));
 }
 
 .gb-store-cta-card {

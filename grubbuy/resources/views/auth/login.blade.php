@@ -5,9 +5,7 @@
 <div class="gb-container" style="padding: 28px 24px 48px; max-width: 520px;">
     <div class="gb-card gb-card-pad">
         <div style="text-align: center; margin-bottom: 20px;">
-            <span class="gb-brand-logo" style="width: 46px; height: 46px; margin-bottom: 10px;">
-                <x-icon name="cart" :size="24" />
-            </span>
+            <img src="{{ asset('images/brand/groupbuy-logo.png') }}" alt="Logo GroupBuy" class="gb-brand-logo-img gb-brand-logo-lg">
             <h1 class="gb-page-title" style="font-size: 1.5rem;">Masuk ke GroupBuy</h1>
             <p class="gb-label-sm" style="margin: 4px 0 0;">Masuk untuk mulai belanja hemat, memantau invoice pesanan, atau mengakses Panel Admin.</p>
         </div>

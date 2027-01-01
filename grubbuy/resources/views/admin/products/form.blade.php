@@ -96,7 +96,7 @@
         <h2 class="gb-section-title mb-3">Pratinjau Foto &amp; Aturan Stok</h2>
         <div style="border: 1px solid var(--gb-border); border-radius: 12px; padding: 12px; background: #F8FAFC; text-align: center; margin-bottom: 14px;">
             <img id="prodImgPreview"
-                 src="{{ $product ? $product->imageUrl() : asset('images/products/placeholder.svg') }}"
+                 src="{{ $product ? $product->imageUrl() : asset('images/products/placeholder.png') }}"
                  alt="Pratinjau foto produk"
                  style="width: 100%; max-height: 220px; object-fit: contain; border-radius: 8px;">
         </div>

@@ -56,11 +56,24 @@ class Product extends Model
     public function imageUrl(): string
     {
         if (! $this->image_path) {
-            return asset('images/products/placeholder.svg');
+            return asset('images/products/placeholder.png');
         }
 
         if (str_starts_with($this->image_path, 'images/')) {
-            return asset($this->image_path);
+            $path = $this->image_path;
+            if (str_ends_with(strtolower($path), '.svg')) {
+                $pngPath = preg_replace('/\.svg$/i', '.png', $path);
+                if ($pngPath && file_exists(public_path($pngPath))) {
+                    return asset($pngPath);
+                }
+                $path = $pngPath ?: $path;
+            }
+
+            if (file_exists(public_path($path))) {
+                return asset($path);
+            }
+
+            return asset('images/products/placeholder.png');
         }
 
         return route('media.public', ['path' => $this->image_path]);

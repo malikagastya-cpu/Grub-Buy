@@ -5,6 +5,7 @@
 <div class="gb-container" style="padding: 24px 24px 48px; max-width: 640px;">
     <div class="gb-card gb-card-pad">
         <div style="margin-bottom: 18px;">
+            <img src="{{ asset('images/brand/groupbuy-logo.png') }}" alt="Logo GroupBuy" class="gb-brand-logo-img" style="margin-bottom: 10px;">
             <h1 class="gb-page-title" style="font-size: 1.5rem;">Daftar Akun Baru</h1>
             <p class="gb-label-sm" style="margin: 4px 0 0;">Buat akun untuk belanja dengan harga grosir bertingkat, memantau status pengiriman, dan menyimpan alamat utama.</p>
         </div>

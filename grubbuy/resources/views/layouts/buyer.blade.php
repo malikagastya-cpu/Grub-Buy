@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>@yield('title', 'GroupBuy — Sistem Pembelian Kolektif Diskon Bertingkat')</title>
+    <link rel="icon" type="image/png" href="{{ asset('images/brand/favicon.png') }}">
     <link rel="stylesheet" href="{{ asset('css/groupbuy.css') }}">
     @stack('styles')
 </head>
@@ -18,7 +19,7 @@
     <header class="gb-topbar">
         <div class="gb-container gb-topbar-inner">
             <a href="{{ route('home') }}" class="gb-brand">
-                <span class="gb-brand-logo"><x-icon name="cart" :size="20" /></span>
+                <img src="{{ asset('images/brand/groupbuy-logo.png') }}" alt="Logo GroupBuy" class="gb-brand-logo-img">
                 <span>
                     <span class="gb-brand-title">GroupBuy</span>
                     <span class="gb-brand-sub">Belanja Bareng, Makin Hemat</span>
@@ -143,7 +144,7 @@
             <div class="gb-footer-grid">
                 <div>
                     <div class="flex items-center gap-2 mb-2">
-                        <span class="gb-brand-logo" style="width:32px;height:32px;"><x-icon name="cart" :size="17" /></span>
+                        <img src="{{ asset('images/brand/groupbuy-logo.png') }}" alt="Logo GroupBuy" class="gb-brand-logo-img gb-brand-logo-sm">
                         <strong style="color:#FFFFFF;font-size:1.1rem;">GroupBuy</strong>
                     </div>
                     <p style="margin: 0 0 8px; max-width: 520px;">

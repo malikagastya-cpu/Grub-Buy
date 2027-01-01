@@ -19,7 +19,14 @@
     </div>
 @endif
 
-@if($errors->any())
+@if(session('info'))
+    <div class="gb-alert gb-alert-info" role="status">
+        <x-icon name="info" :size="18" />
+        <div>{{ session('info') }}</div>
+    </div>
+@endif
+
+@if(isset($errors) && $errors->any())
     <div class="gb-alert gb-alert-danger" role="alert">
         <x-icon name="x-circle" :size="18" />
         <div>
